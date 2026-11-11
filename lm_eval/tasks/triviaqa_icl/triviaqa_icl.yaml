@@ -1,2 +1,2 @@
 task: triviaqa_icl
-class: !function task.TriviaQA
+class: !function icr_task.BasedTriviaQA

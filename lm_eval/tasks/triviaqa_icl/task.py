@@ -27,7 +27,8 @@ class TriviaQA(ConfigurableTask):
         return self.dataset["validation"]
 
     def doc_to_text(self, doc):
-        return doc["context"] + '\n' + doc["question"]
+        context = re.sub(r"\[PAR\]|\[Doc\]|\[TLE\]", "", doc["context"])
+        return context + '\n' + doc["question"].strip()
         # return doc["text"].strip()
 
     def doc_to_target(self, doc):

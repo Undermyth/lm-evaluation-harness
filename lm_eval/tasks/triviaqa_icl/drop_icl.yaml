@@ -1,0 +1,2 @@
+task: drop_icl
+class: !function icr_task.BasedDrop

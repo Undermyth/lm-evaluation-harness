@@ -1,0 +1,2 @@
+task: triviaqa_icl_ref
+class: !function task.TriviaQA
